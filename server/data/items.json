@@ -1,0 +1,23 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "Laptop Pro X",
+    "description": "High-performance laptop for professional use with 16GB RAM and 512GB SSD.",
+    "quantity": 15,
+    "price": 1200.00
+  },
+  {
+    "id": "f1e2d3c4-b5a6-0987-6543-210fedcba987",
+    "name": "Wireless Mouse Ergonomic",
+    "description": "Comfortable wireless mouse with adjustable DPI for extended use.",
+    "quantity": 50,
+    "price": 25.50
+  },
+  {
+    "id": "1a2b3c4d-5e6f-7890-abcd-ef0123456789",
+    "name": "USB-C Hub 7-in-1",
+    "description": "Multi-port adapter for USB-C devices, including HDMI, USB 3.0, and SD card readers.",
+    "quantity": 30,
+    "price": 45.99
+  }
+]
